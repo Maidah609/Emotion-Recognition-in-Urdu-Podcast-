@@ -2,7 +2,7 @@
 
 **CS4045 Deep Learning for Perception** — FAST NUCES, Chiniot-Faisalabad Campus  
 **Authors:** Zonia Amer, Maidah Nasir  
-**Live App:** [Streamlit Web App](https://urdu-podcast-emotions.streamlit.app/?embed=true)
+**Live App:** [Streamlit Web App](https://mjhrvixdxwggpopcwgwa7q.streamlit.app/)
 
 ---
 
@@ -26,7 +26,7 @@ This project analyzes **50,150 Urdu podcast clips** across **306 episodes** to s
 
 ## Streamlit App
 The best 12-class emotion model is deployed on Streamlit:  
-**[https://urdu-podcast-emotions.streamlit.app/?embed=true](https://urdu-podcast-emotions.streamlit.app/?embed=true)**
+**[https://urdu-podcast-emotions.streamlit.app/?embed=true](https://mjhrvixdxwggpopcwgwa7q.streamlit.app/)**
 
 Upload an episode CSV containing `start_s` and `transcript` columns to generate:
 - Per-clip emotion predictions (downloadable as CSV)
